@@ -1,0 +1,6 @@
+{
+  "name": "Bank Statement Generator & Editor",
+  "description": "Pixel-perfect Central Bank of India account statement document viewer with printable A4 format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
